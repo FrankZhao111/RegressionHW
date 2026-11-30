@@ -1,0 +1,24 @@
+{
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "scikit_learn": "1.8.0",
+  "config": {
+    "random_seed": 42,
+    "test_fraction": 0.3,
+    "preparation_cost": 1500.0,
+    "optional_feature": "Num_Owners",
+    "drop_p_value_threshold": 0.05,
+    "selection_rule": "Drop Num_Owners only if its full-model training p-value is at least 0.05 and removal does not reduce training adjusted R-squared. Never use test fit or auction profit to choose the model.",
+    "sales_file": "data/used_car_sales.csv",
+    "auction_file": "data/auction_lots.csv",
+    "example_file": "examples/new_car.json",
+    "output_directory": "outputs"
+  },
+  "sha256": {
+    "sales_file": "ce4c384bbd6dcd08c65109d2bd70fad8e8a39c6ed6c820c3c28398211ba3144d",
+    "auction_file": "222d2a987eb0f7d5e4e027015e570f91e9e56bdebd169c4402aa0fac7dad0fbf"
+  },
+  "notes": "No timestamp: identical inputs/config reproduce identical numeric files. Auction outcomes and test fit never select features."
+}

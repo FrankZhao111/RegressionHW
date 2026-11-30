@@ -1,0 +1,14 @@
+{
+  "sales_rows": 240,
+  "auction_rows": 40,
+  "train_rows": 168,
+  "test_rows": 72,
+  "missing_source_values": 0,
+  "imputed_values": 0,
+  "sales_duplicate_rows": 0,
+  "auction_duplicate_rows": 0,
+  "train_test_ids_disjoint": true,
+  "sales_period": "The last year, as described by the supplied assignment; exact dates not provided",
+  "auction_period": "One recent auction, as described by the supplied assignment; exact date not provided",
+  "provenance": "Course-provided CSVs. Original collection or synthetic-generation method not supplied."
+}

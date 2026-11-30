@@ -1,0 +1,12 @@
+{
+  "random_seed": 42,
+  "test_fraction": 0.3,
+  "preparation_cost": 1500.0,
+  "optional_feature": "Num_Owners",
+  "drop_p_value_threshold": 0.05,
+  "selection_rule": "Drop Num_Owners only if its full-model training p-value is at least 0.05 and removal does not reduce training adjusted R-squared. Never use test fit or auction profit to choose the model.",
+  "sales_file": "data/used_car_sales.csv",
+  "auction_file": "data/auction_lots.csv",
+  "example_file": "examples/new_car.json",
+  "output_directory": "outputs"
+}

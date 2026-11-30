@@ -1,0 +1,30 @@
+{
+  "input": {
+    "Mileage_K": 45,
+    "Age_Years": 4,
+    "Horsepower": 200,
+    "Accident": "no",
+    "Num_Owners": 2,
+    "Auction_Price": 25500
+  },
+  "baseline": {
+    "rule": "baseline",
+    "decision": "PASS",
+    "predicted_retail_price": 25851.190476190477,
+    "auction_price": 25500.0,
+    "preparation_cost": 1500.0,
+    "predicted_margin": -1148.809523809523,
+    "auction_price_must_be_below": 24351.190476190477,
+    "meaning": "Expected margin from the point prediction. Actual profit is unknown until retail sale."
+  },
+  "v1": {
+    "rule": "v1",
+    "decision": "BUY",
+    "predicted_retail_price": 28083.046159281548,
+    "auction_price": 25500.0,
+    "preparation_cost": 1500.0,
+    "predicted_margin": 1083.0461592815482,
+    "auction_price_must_be_below": 26583.046159281548,
+    "meaning": "Expected margin from the point prediction. Actual profit is unknown until retail sale."
+  }
+}

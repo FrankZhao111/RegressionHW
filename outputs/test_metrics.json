@@ -1,0 +1,15 @@
+{
+  "baseline": {
+    "rows": 72,
+    "r_squared": -0.013677853506103954,
+    "rmse_dollars": 6494.153971747817,
+    "sse_dollars_squared": 3036530578.2312927
+  },
+  "v1": {
+    "rows": 72,
+    "r_squared": 0.8226790130498027,
+    "rmse_dollars": 2716.143256382658,
+    "sse_dollars_squared": 531175261.6218952
+  },
+  "rmse_reduction_pct": 58.17556423517253
+}

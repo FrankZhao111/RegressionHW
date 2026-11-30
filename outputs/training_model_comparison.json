@@ -1,0 +1,164 @@
+{
+  "selection_basis": "Training p-value and adjusted R-squared only",
+  "rule": "Drop Num_Owners only if its full-model training p-value is at least 0.05 and removal does not reduce training adjusted R-squared. Never use test fit or auction profit to choose the model.",
+  "selected": "reduced",
+  "dropped_features": [
+    "Num_Owners"
+  ],
+  "optional_feature_full_model_p_value": 0.8653458920026932,
+  "full": {
+    "family": "Multiple linear ordinary least squares",
+    "features": [
+      "Mileage_K",
+      "Age_Years",
+      "Horsepower",
+      "Accident",
+      "Num_Owners"
+    ],
+    "coefficients": {
+      "Intercept": 21698.629232027244,
+      "Mileage_K": -78.59275076638345,
+      "Age_Years": -1300.6403680821943,
+      "Horsepower": 75.01582149713174,
+      "Accident": -2171.7835278660714,
+      "Num_Owners": 62.92480554765485
+    },
+    "coefficient_table": [
+      {
+        "term": "Intercept",
+        "coefficient": 21698.629232027244,
+        "standard_error": 1093.27925126945,
+        "t_statistic": 19.847288976564865,
+        "p_value": 3.1280730344127396e-45,
+        "ci_95_low": 19539.713436122518,
+        "ci_95_high": 23857.54502793197
+      },
+      {
+        "term": "Mileage_K",
+        "coefficient": -78.59275076638345,
+        "standard_error": 13.878553864950964,
+        "t_statistic": -5.662891936087257,
+        "p_value": 6.627495516323717e-08,
+        "ci_95_low": -105.99895016929575,
+        "ci_95_high": -51.18655136347114
+      },
+      {
+        "term": "Age_Years",
+        "coefficient": -1300.6403680821943,
+        "standard_error": 185.07448476974517,
+        "t_statistic": -7.027658997405,
+        "p_value": 5.535518064584802e-11,
+        "ci_95_low": -1666.1098747287224,
+        "ci_95_high": -935.1708614356662
+      },
+      {
+        "term": "Horsepower",
+        "coefficient": 75.01582149713174,
+        "standard_error": 4.747435328387523,
+        "t_statistic": 15.801336154822573,
+        "p_value": 1.2433193554270405e-34,
+        "ci_95_low": 65.64098601151261,
+        "ci_95_high": 84.39065698275087
+      },
+      {
+        "term": "Accident",
+        "coefficient": -2171.7835278660714,
+        "standard_error": 511.5603607209887,
+        "t_statistic": -4.245410111145396,
+        "p_value": 3.665156801581503e-05,
+        "ci_95_low": -3181.9698476346766,
+        "ci_95_high": -1161.5972080974661
+      },
+      {
+        "term": "Num_Owners",
+        "coefficient": 62.92480554765485,
+        "standard_error": 370.4891032482334,
+        "t_statistic": 0.16984252707020714,
+        "p_value": 0.8653458920026932,
+        "ci_95_low": -668.6858751493809,
+        "ci_95_high": 794.5354862446906
+      }
+    ],
+    "training_rows": 168,
+    "parameter_count_including_intercept": 6,
+    "residual_degrees_of_freedom": 162,
+    "training_sse": 1136963523.7801547,
+    "training_r_squared": 0.8729749009547605,
+    "training_adjusted_r_squared": 0.8690543732064506,
+    "training_mean_sale_price": 25851.190476190477,
+    "encoding": "Accident: yes=1, no=0. Continuous fields stay in original units; no scaling or imputation.",
+    "inference": "Classical two-sided OLS t p-values and 95% intervals, conditional on the specified linear model and usual independent, constant-variance error assumptions. Coefficients are associations, not causal effects."
+  },
+  "reduced": {
+    "family": "Multiple linear ordinary least squares",
+    "features": [
+      "Mileage_K",
+      "Age_Years",
+      "Horsepower",
+      "Accident"
+    ],
+    "coefficients": {
+      "Intercept": 21762.398033120415,
+      "Mileage_K": -78.15329223996467,
+      "Age_Years": -1291.631057414406,
+      "Horsepower": 75.02035253308584,
+      "Accident": -2176.6377249474867
+    },
+    "coefficient_table": [
+      {
+        "term": "Intercept",
+        "coefficient": 21762.398033120415,
+        "standard_error": 1023.7231372877387,
+        "t_statistic": 21.25808945842321,
+        "p_value": 7.353145665451843e-49,
+        "ci_95_low": 19740.92912117912,
+        "ci_95_high": 23783.86694506171
+      },
+      {
+        "term": "Mileage_K",
+        "coefficient": -78.15329223996467,
+        "standard_error": 13.5945455474852,
+        "t_statistic": -5.748871263623956,
+        "p_value": 4.316370372662279e-08,
+        "ci_95_low": -104.99741658887757,
+        "ci_95_high": -51.30916789105178
+      },
+      {
+        "term": "Age_Years",
+        "coefficient": -1291.631057414406,
+        "standard_error": 176.78085889726657,
+        "t_statistic": -7.30639654921587,
+        "p_value": 1.1585725664052127e-11,
+        "ci_95_low": -1640.7068939085289,
+        "ci_95_high": -942.5552209202833
+      },
+      {
+        "term": "Horsepower",
+        "coefficient": 75.02035253308584,
+        "standard_error": 4.733196863096571,
+        "t_statistic": 15.84982723156918,
+        "p_value": 7.785570120824091e-35,
+        "ci_95_low": 65.67406547133461,
+        "ci_95_high": 84.36663959483707
+      },
+      {
+        "term": "Accident",
+        "coefficient": -2176.6377249474867,
+        "standard_error": 509.23751638006803,
+        "t_statistic": -4.274307479190043,
+        "p_value": 3.2531415155581554e-05,
+        "ci_95_low": -3182.1906627113294,
+        "ci_95_high": -1171.084787183644
+      }
+    ],
+    "training_rows": 168,
+    "parameter_count_including_intercept": 5,
+    "residual_degrees_of_freedom": 163,
+    "training_sse": 1137165976.8671865,
+    "training_r_squared": 0.8729522822665665,
+    "training_adjusted_r_squared": 0.8698345468620651,
+    "training_mean_sale_price": 25851.190476190477,
+    "encoding": "Accident: yes=1, no=0. Continuous fields stay in original units; no scaling or imputation.",
+    "inference": "Classical two-sided OLS t p-values and 95% intervals, conditional on the specified linear model and usual independent, constant-variance error assumptions. Coefficients are associations, not causal effects."
+  }
+}

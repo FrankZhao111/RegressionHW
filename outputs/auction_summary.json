@@ -1,0 +1,24 @@
+{
+  "baseline": {
+    "cars_bought": 14,
+    "money_losing_cars_bought": 10,
+    "break_even_cars_bought": 0,
+    "total_profit_dollars": -6000.0,
+    "purchase_and_preparation_outlay_dollars": 254800.0
+  },
+  "v1": {
+    "cars_bought": 17,
+    "money_losing_cars_bought": 6,
+    "break_even_cars_bought": 0,
+    "total_profit_dollars": 15800.0,
+    "purchase_and_preparation_outlay_dollars": 404000.0
+  },
+  "profit_improvement_dollars": 21800.0,
+  "auction_lots_evaluated": 40,
+  "assumptions": [
+    "Each selected car can be acquired at the recorded winning bid.",
+    "Preparation costs exactly $1,500 per purchased car, as assigned.",
+    "Retail proceeds equal Later_Sale_Price. No extra costs, budget constraint or capacity limit.",
+    "The 40-lot result is one retrospective auction, not a forecast of recurring profit."
+  ]
+}
